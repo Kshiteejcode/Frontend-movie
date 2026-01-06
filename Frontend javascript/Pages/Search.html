@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Search movies and create your personal watchlist" />
+
+  <title>Movie </title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../style/style.css" />
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="app-header">
+    <h1 class="logo">🎬 Movie </h1>
+    <nav>
+      <a href="watchlist.html" class="nav-link">Watchlist</a>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+
+    <!-- Search -->
+    <section class="search-section" aria-labelledby="search-heading">
+      <h2 id="search-heading" class="visually-hidden">Search Movies</h2>
+
+      <form id="search-form" class="search-form" role="search">
+        <label for="search-input" class="visually-hidden">
+          Search movies
+        </label>
+
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search movies..."
+          autocomplete="off"
+          required
+        />
+
+        <button type="submit" aria-label="Search movies">
+          Search
+        </button>
+      </form>
+    </section>
+
+    <!-- Results -->
+    <section
+      id="results"
+      class="results-grid"
+      aria-live="polite"
+      aria-busy="false"
+    ></section>
+
+  </main>
+
+ 
+  
+
+ 
+  <script src="../script/search.js"></script>
+</body>
+</html>

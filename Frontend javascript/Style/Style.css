@@ -1,0 +1,170 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #121212;
+  color: #fff;
+  line-height: 1.5;
+}
+
+header.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: #8d8a8a;
+  border-bottom: 1px solid #e2dcdc;
+}
+
+header h1.logo {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+header a.nav-link {
+  color: #303131;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+  font-size: large;
+}
+
+header a.nav-link:hover {
+  color: #82c7ff;
+}
+
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-form input[type="search"] {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #a5a0a0;
+  border-radius: 4px;
+  background-color: #1e1e1e;
+  color: #9b9494;
+  font-size: 1rem;
+}
+
+.search-form input[type="search"]::placeholder {
+  color: #cec4c4;
+}
+
+.search-form button {
+  padding: 10px 16px;
+  border: none;
+  background-color: #4da6ff;
+  color: #f5eaea;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-form button:hover {
+  background-color: #82c7ff;
+}
+
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.movie-card {
+  background-color: #1e1e1e;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.movie-card img {
+  width: 100%;
+  display: block;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  font-size: 1.1rem;
+  margin: 8px 12px;
+}
+
+.movie-card p {
+  margin: 0 12px 8px;
+}
+
+.movie-card button {
+  display: block;
+  margin: 0 12px 12px;
+  width: calc(100% - 24px);
+  padding: 8px;
+  background-color: #4da6ff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.movie-card button:hover {
+  background-color: #82c7ff;
+}
+
+.movie-card button:disabled {
+  background-color: #333;
+  cursor: not-allowed;
+}
+
+/* ---------------- Footer ---------------- */
+footer.app-footer {
+  text-align: center;
+  padding: 16px;
+  margin-top: 40px;
+  background-color: #1e1e1e;
+  border-top: 1px solid #333;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* ---------------- Utility ---------------- */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 600px) {
+  .results-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+
+  .movie-card img {
+    height: 220px;
+  }
+}
